@@ -54,5 +54,4 @@ IPL-Pulse/
 - Add player career trend pages (career strike rate/economy over time)
 - Extend the dataset with post-2022 seasons
 
-## License
-MIT — see [LICENSE](LICENSE). Match data is sourced from publicly available IPL statistics for educational/analytical use.
+
